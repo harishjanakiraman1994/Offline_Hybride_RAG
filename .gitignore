@@ -1,0 +1,24 @@
+
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# Generated Files
+uploads/
+faiss_index/
+graphs/
+
+# VS Code
+.vscode/
+.idea/
+
+# Logs
+*.log
